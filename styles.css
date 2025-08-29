@@ -1,0 +1,211 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  width: auto;
+  border: 15px solid #0099ff;
+  padding: 100px;
+  margin: 50px;
+
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* exemplo de comentarioss */ 
+.ex {
+  padding: 10px;
+  margin: 5px 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  height: 15px;
+  max-width: 2000px;
+  max-height: 15px;
+}
+
+.cor1 { 
+  color: red; 
+}
+.cor2 { 
+  background: lightblue; 
+}
+
+.cor3 { 
+  background: hsl(202, 50%, 47%) ; 
+  opacity: 0.6; 
+}
+
+.fonte1 { 
+  font-family: Arial; 
+  font-size: 20px; 
+}
+.fonte2 { 
+  text-align: center; 
+  font-weight: bold; }
+
+.fonte3 { 
+  text-decoration: underline; 
+  line-height: 2; 
+}
+
+.borda1 { 
+  border: 2px solid black; 
+}
+
+.borda2 { 
+  border: 2px solid blue; 
+  border-radius: 10px; 
+}
+
+.borda3 { 
+  padding: 20px;
+   margin: 10px; 
+   border: 2px dashed orange; 
+  }
+
+.borda4 {
+    border-style: dotted;
+    border-width: 5px 5px;
+  }
+
+.borda5{
+    border-style: dashed;
+    border-width: 5px 5px;
+  }
+
+.borda6 {
+  border-style: solid;
+   border-width: 5px 5px;
+}
+
+.borda10 {
+  border-style: inset;
+  border-width: 5px 5px;
+}
+
+.borda11 {
+  border-style: outset;
+  border-width: 5px 5px;
+}
+
+.borda12 
+{
+  border-style: none;
+  border-width: 5px 5px;
+  max-width: 50px;
+}
+
+.borda14 {
+  border-style: dotted dashed solid double;
+  border-width: 5px 5px;
+}
+
+.tamanho1 { 
+  width: 200px; 
+}
+.tamanho2 {
+  width: 50%; 
+}
+
+.inline { 
+  display: inline-block; 
+  padding: 5px; 
+  background: #ddd; 
+}
+
+.layout {
+  text-align: center;
+  display: flex;
+  gap: 20px; 
+}
+.caixa {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: bold;
+  font-variant: small-caps;
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+  background: #0099ff;
+}
+
+
+.lista { 
+  list-style-type: square; 
+}
+
+.tabela {
+  border-collapse: collapse;
+  width: 100%;
+}
+.tabela th, 
+.tabela td {
+  border: 1px solid #333;
+  padding: 5px;
+  text-align: center;
+}
+
+.sombra { 
+  box-shadow: 2px 2px 5px gray;
+}
+
+.botao {
+  padding: 10px 15px;
+  border: none;
+  background: teal;
+  color: white;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: rgb(0, 56, 139);
+}
+
+.Imag{
+  background-image: url("download.jfif");
+  width: 250px;
+  height:200px;
+  z-index: -1;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Menu vertical usei chat nesse prof */
+.nav-vertical {
+  width: 200px;
+  background-color: #f1f1f1;
+}
+
+.nav-vertical li a {
+  display: block;
+  color: black;
+  padding: 12px;
+  text-decoration: none;
+}
+
+.nav-vertical li a.active {
+  background-color: #0099ff;
+  color: white;
+}
+
+.nav-vertical li a:hover:not(.active) {
+  background-color: #555;
+  color: white;
+}
+
